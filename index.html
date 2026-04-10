@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Faro - Semana 4</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <!-- HEADER CON RELOJ EN VIVO (Requerimiento 1) -->
+    <header class="cabecera">
+        <h1>El Faro</h1>
+        <p class="subtitulo">Tu periódico digital de confianza</p>
+        <div id="fecha-hora" class="reloj">Cargando...</div>
+    </header>
+
+    <!-- NAVEGACIÓN -->
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#deportes">Deporte</a></li>
+            <li><a href="#negocios">Negocios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- SECCIÓN INICIO -->
+        <section id="inicio" class="seccion">
+            <div class="encabezado-seccion">
+                <h2>Noticias Principales</h2>
+                <!-- REQUERIMIENTO 4: Contador -->
+                <span class="contador">Artículos: <span id="contador-inicio">0</span></span>
+            </div>
+
+            <!-- REQUERIMIENTO 2: Formulario dinámico -->
+            <div class="formulario-agregar">
+                <h3>Agregar Nueva Noticia</h3>
+                <select id="categoria-select" class="select-categoria">
+                    <option value="inicio">Sección: Noticias Principales</option>
+                    <option value="deportes">Sección: Deportes</option>
+                    <option value="negocios">Sección: Negocios</option>
+                </select>
+                <input type="text" id="titulo" placeholder="Título del artículo" required>
+                <textarea id="descripcion" placeholder="Descripción detallada del artículo..." rows="3" required></textarea>
+                <button id="btn-agregar" class="btn-primario">Publicar Artículo</button>
+            </div>
+            
+        <div class="video-container">
+    <h3>Video Destacado</h3>
+    <video id="video-noticia" controls width="100%" poster="https://via.placeholder.com/800x450/2c3e50/ffffff?text=Video+Noticia">
+        <source src="video/mi-video.mp4" type="video/mp4">
+        Tu navegador no soporta videos HTML5.
+    </video>
+    <p class="video-descripcion">Documental: El futuro de la tecnología</p>
+</div>
+    
+            <div class="audio-container">
+            <h3>Podcast del Día</h3>
+            <!-- Audio de ejemplo libre de derechos -->
+            <audio controls>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+            Tu navegador no soporta audio HTML5.
+            </audio>
+            <p class="audio-descripcion">Resumen de las noticias más importantes del día</p>
+            </div>
+
+
+            <div id="lista-articulos-inicio" class="grid-articulos">
+                <!-- Artículos dinámicos -->
+            </div>
+        </section>
+
+        <!-- SECCIÓN DEPORTES -->
+        <section id="deportes" class="seccion">
+            <div class="encabezado-seccion">
+                <h2>Deportes</h2>
+                <!-- REQUERIMIENTO 4: Contador -->
+                <span class="contador">Artículos: <span id="contador-deportes">0</span></span>
+            </div>
+            <div id="lista-articulos-deportes" class="grid-articulos">
+                <!-- Artículos dinámicos -->
+            </div>
+        </section>
+
+        <!-- SECCIÓN NEGOCIOS -->
+        <section id="negocios" class="seccion">
+            <div class="encabezado-seccion">
+                <h2>Negocios</h2>
+                <!-- REQUERIMIENTO 4: Contador -->
+                <span class="contador">Artículos: <span id="contador-negocios">0</span></span>
+            </div>
+            <div id="lista-articulos-negocios" class="grid-articulos">
+                <!-- Artículos dinámicos -->
+            </div>
+        </section>
+
+        <!-- REQUERIMIENTO 3: Formulario de contacto -->
+        <section id="contacto" class="seccion-contacto">
+            <h2>Contacto</h2>
+            <form id="form-contacto">
+                <div class="campo">
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="campo">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- FOOTER ESTILO SEMANA 3 -->
+    <footer>
+        <div class="contenido-footer">
+            <h3>Avisos legales</h3>
+            <div class="enlaces-footer">
+                <a href="#">Política de cookies</a> | 
+                <a href="#">Términos de uso</a>
+            </div>
+            <div class="redes-sociales">
+                <h3>Redes sociales</h3>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 El Faro - Instituto Profesional AIEP</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
